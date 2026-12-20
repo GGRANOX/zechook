@@ -1,0 +1,83 @@
+{"t": 0.06, "kind": "cmd", "cmd": "zechook init --db shop.db", "out": "API key + webhook secret created (hidden)"}
+{"t": 0.13, "kind": "cmd", "cmd": "zechook webhook add http://127.0.0.1:8099/zechook"}
+{"t": 0.18, "kind": "cmd", "cmd": "zechook webhook add http://127.0.0.1:8098/hook"}
+{"t": 3.19, "kind": "cmd", "cmd": "zechook serve --db shop.db --confirmations 3", "out": {"ok": true, "height": 112, "network": "regtest"}}
+{"t": 3.19, "kind": "note", "text": "analytics webhook endpoint :8098 is DOWN for now"}
+{"t": 3.19, "kind": "scene", "id": "A", "title": "Latte, paid in full"}
+{"t": 3.2, "kind": "order", "order_id": "order-1", "item": "Latte", "price": "0.125", "invoice": "inv_7pmp48JlXqiwMjRl", "uri": "zcash:uregtest1mc7v0wu7endyuwhm036t8f2gtj7496ggh8zmt6wlt4cjudawt7a0z8hxmz3vv9zn5z75ajs75rp7nze8f8f5c4cn5p5hhzzma5pacsel?amount=0.125&memo=WmVjSG9vayBpbnZfN3BtcDQ4SmxYcWl3TWpSbDogTGF0dGU&message=Latte", "pay_url": "/pay/inv_7pmp48JlXqiwMjRl"}
+{"t": 3.23, "kind": "pay_page", "url": "/pay/inv_7pmp48JlXqiwMjRl", "qr": "qr-latte.png"}
+{"t": 3.23, "kind": "wallet_parsed_uri", "invoice": "inv_7pmp48JlXqiwMjRl", "address": "uregtest1mc7v0wu7endyuwhm036t8f2gtj7496ggh8zmt6wlt4cjudawt7a0z8hxmz3vv9zn5z75ajs75rp7nze8f8f5c4cn5p5hhzzma5pacsel", "amount": "0.125", "memo": "ZecHook inv_7pmp48JlXqiwMjRl: Latte"}
+{"t": 6.47, "kind": "customer_paid", "invoice": "inv_7pmp48JlXqiwMjRl", "amount": "0.125", "txid": "ad183689f6764af932a86aff2f0eab8007b67053f54a2e00512cb91c18604f4e", "height": 112, "note": ""}
+{"t": 6.47, "kind": "invoice_state", "invoice": "inv_7pmp48JlXqiwMjRl", "status": "open", "received": 0, "confirmed": 0, "confirmations": 0, "height": 112}
+{"t": 8.48, "kind": "invoice_state", "invoice": "inv_7pmp48JlXqiwMjRl", "status": "confirming", "received": 12500000, "confirmed": 0, "confirmations": 0, "height": 113}
+{"t": 12.49, "kind": "invoice_state", "invoice": "inv_7pmp48JlXqiwMjRl", "status": "confirming", "received": 12500000, "confirmed": 0, "confirmations": 1, "height": 114}
+{"t": 16.51, "kind": "invoice_state", "invoice": "inv_7pmp48JlXqiwMjRl", "status": "confirming", "received": 12500000, "confirmed": 0, "confirmations": 2, "height": 115}
+{"t": 20.52, "kind": "invoice_state", "invoice": "inv_7pmp48JlXqiwMjRl", "status": "paid", "received": 12500000, "confirmed": 12500000, "confirmations": 3, "height": 116}
+{"t": 22.02, "kind": "shop_orders", "orders": {"order-1": "PAID - shipping"}}
+{"t": 22.02, "kind": "scene", "id": "B", "title": "Hoodie, underpaid then topped up"}
+{"t": 22.04, "kind": "order", "order_id": "order-2", "item": "Hoodie", "price": "0.2", "invoice": "inv_G5m57Wz2lKt7Ou81", "uri": "zcash:uregtest1rfnvugsmdg3en6wvvs7027r39f6tn5ru628ke0gejrpnk8ky86993lr43d3vz53enpkqqekxndm2uhpfey957xa6d2yn4w85ngq98ncd?amount=0.2&memo=WmVjSG9vayBpbnZfRzVtNTdXejJsS3Q3T3U4MTogSG9vZGll&message=Hoodie", "pay_url": "/pay/inv_G5m57Wz2lKt7Ou81"}
+{"t": 22.04, "kind": "wallet_parsed_uri", "invoice": "inv_G5m57Wz2lKt7Ou81", "address": "uregtest1rfnvugsmdg3en6wvvs7027r39f6tn5ru628ke0gejrpnk8ky86993lr43d3vz53enpkqqekxndm2uhpfey957xa6d2yn4w85ngq98ncd", "amount": "0.2", "memo": "ZecHook inv_G5m57Wz2lKt7Ou81: Hoodie"}
+{"t": 23.66, "kind": "customer_paid", "invoice": "inv_G5m57Wz2lKt7Ou81", "amount": "0.05", "txid": "48703005e1dca51e557a3b392977dbc4d8d033cfe6d9ce7206740fe772c31416", "height": 116, "note": "customer sends too little"}
+{"t": 23.67, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "open", "received": 0, "confirmed": 0, "confirmations": 0, "height": 116}
+{"t": 25.67, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "partially_paid", "received": 5000000, "confirmed": 0, "confirmations": 1, "height": 117}
+{"t": 27.18, "kind": "shop_orders", "orders": {"order-1": "PAID - shipping", "order-2": "partially paid, missing 0.15 ZEC"}}
+{"t": 27.18, "kind": "wallet_parsed_uri", "invoice": "inv_G5m57Wz2lKt7Ou81", "address": "uregtest1rfnvugsmdg3en6wvvs7027r39f6tn5ru628ke0gejrpnk8ky86993lr43d3vz53enpkqqekxndm2uhpfey957xa6d2yn4w85ngq98ncd", "amount": "0.2", "memo": "ZecHook inv_G5m57Wz2lKt7Ou81: Hoodie"}
+{"t": 28.8, "kind": "customer_paid", "invoice": "inv_G5m57Wz2lKt7Ou81", "amount": "0.15", "txid": "1002c3cd82bf468dbc073a949049f312c3e929ea652586c1b9221d50beef88ce", "height": 117, "note": "customer tops up the rest"}
+{"t": 28.8, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "partially_paid", "received": 5000000, "confirmed": 0, "confirmations": 1, "height": 117}
+{"t": 29.81, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "partially_paid", "received": 5000000, "confirmed": 0, "confirmations": 2, "height": 118}
+{"t": 31.82, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "confirming", "received": 20000000, "confirmed": 0, "confirmations": 2, "height": 118}
+{"t": 34.83, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "confirming", "received": 20000000, "confirmed": 5000000, "confirmations": 3, "height": 119}
+{"t": 38.84, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "confirming", "received": 20000000, "confirmed": 5000000, "confirmations": 4, "height": 120}
+{"t": 43.86, "kind": "invoice_state", "invoice": "inv_G5m57Wz2lKt7Ou81", "status": "paid", "received": 20000000, "confirmed": 20000000, "confirmations": 5, "height": 121}
+{"t": 45.36, "kind": "shop_orders", "orders": {"order-1": "PAID - shipping", "order-2": "PAID - shipping"}}
+{"t": 45.36, "kind": "scene", "id": "C", "title": "Second webhook endpoint comes back online"}
+{"t": 46.36, "kind": "note", "text": "analytics endpoint :8098 is UP; ZecHook keeps retrying with backoff until delivered"}
+{"t": 46.37, "kind": "scene", "id": "D", "title": "Ticket: window closes, late payment, private refund"}
+{"t": 46.38, "kind": "order", "order_id": "order-3", "item": "Concert ticket", "price": "0.03", "invoice": "inv_56qPuPQtBGYwumMj", "uri": "zcash:uregtest1khhmkd85xmk4hzawn8wcsasy7fkwg7h9va832yem2upw99el0utcxflj2a5nr7u2jj8qzp79a5kn2u72swu5ek7aqwlu7cd6h5uusm7j?amount=0.03&memo=WmVjSG9vayBpbnZfNTZxUHVQUXRCR1l3dW1NajogQ29uY2VydCB0aWNrZXQ&message=Concert%20ticket", "pay_url": "/pay/inv_56qPuPQtBGYwumMj"}
+{"t": 46.38, "kind": "waiting", "seconds": 60, "text": "nobody pays; waiting for the 60 s payment window to close"}
+{"t": 46.38, "kind": "invoice_state", "invoice": "inv_56qPuPQtBGYwumMj", "status": "open", "received": 0, "confirmed": 0, "confirmations": 0, "height": 121}
+{"t": 107.59, "kind": "invoice_state", "invoice": "inv_56qPuPQtBGYwumMj", "status": "expired", "received": 0, "confirmed": 0, "confirmations": 0, "height": 135}
+{"t": 109.09, "kind": "shop_orders", "orders": {"order-1": "PAID - shipping", "order-2": "PAID - shipping", "order-3": "expired"}}
+{"t": 109.14, "kind": "refund_address_added", "invoice": "inv_56qPuPQtBGYwumMj", "refund_to": "uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u", "memo": "ZecHook inv_56qPuPQtBGYwumMj: Concert ticket\nrefund:uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u", "note": "the refund address travels inside the encrypted memo"}
+{"t": 109.14, "kind": "wallet_parsed_uri", "invoice": "inv_56qPuPQtBGYwumMj", "address": "uregtest1khhmkd85xmk4hzawn8wcsasy7fkwg7h9va832yem2upw99el0utcxflj2a5nr7u2jj8qzp79a5kn2u72swu5ek7aqwlu7cd6h5uusm7j", "amount": "0.03", "memo": "ZecHook inv_56qPuPQtBGYwumMj: Concert ticket\nrefund:uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u"}
+{"t": 110.77, "kind": "customer_paid", "invoice": "inv_56qPuPQtBGYwumMj", "amount": "0.03", "txid": "8ac7942bbb59aceed32bc2751f0cfbb55c11e43aa0b40b1ecf8f07a33411bd48", "height": 135, "note": "customer pays after the window closed"}
+{"t": 112.78, "kind": "event", "type": "payment.late", "invoice": "inv_56qPuPQtBGYwumMj", "amount": "0.03", "note": "received after the invoice expired; refund it", "refund_to": "uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u", "refund_uri": "zcash:uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u?amount=0.03&memo=UmVmdW5kIGZvciBpbnZfNTZxUHVQUXRCR1l3dW1NaiAobGF0ZSBwYXltZW50KQ"}
+{"t": 114.28, "kind": "shop_orders", "orders": {"order-1": "PAID - shipping", "order-2": "PAID - shipping", "order-3": "expired, late payment: refund 0.03 ZEC ready to pay"}}
+{"t": 117.51, "kind": "merchant_refunded", "txid": "7d6d88cfac4001652912db652ff00dfaf2432222fd33e747d3bb62256a691d69", "amount": "0.03", "to": "uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u", "height": 136}
+{"t": 120.54, "kind": "customer_got_refund", "txid": "7d6d88cfac4001652912db652ff00dfaf2432222fd33e747d3bb62256a691d69", "amount": "0.03000000", "to_own_address": true, "memo": "Refund for inv_56qPuPQtBGYwumMj (late payment)", "height": 137}
+{"t": 120.54, "kind": "scene", "id": "E", "title": "Forged and replayed webhooks are rejected"}
+{"t": 120.54, "kind": "forged_webhook", "http": 401, "response": {"error": "signature mismatch"}}
+{"t": 120.54, "kind": "replayed_webhook", "http": 401, "response": {"error": "timestamp outside tolerance (possible replay)"}}
+{"t": 120.54, "kind": "shop_orders", "orders": {"order-1": "PAID - shipping", "order-2": "PAID - shipping", "order-3": "expired, late payment: refund 0.03 ZEC ready to pay"}}
+{"t": 120.54, "kind": "scene", "id": "F", "title": "Privacy checks"}
+{"t": 120.54, "kind": "unlinkable_addresses", "count": 3, "distinct": 3, "addresses": ["uregtest1khhmkd85xmk4h…uusm7j", "uregtest1rfnvugsmdg3en…q98ncd", "uregtest1mc7v0wu7endyu…pacsel"]}
+{"t": 120.55, "kind": "one_wallet_account", "orchard_balance_zat": 20500000}
+{"t": 120.55, "kind": "chain_view", "txid": "ad183689f6764af932a86aff2f0eab8007b67053f54a2e00512cb91c18604f4e", "transparent_inputs": 0, "transparent_outputs": 0, "orchard_actions": 2, "value_balance": "0.00010000", "note": "no address, amount or memo is visible on chain; only the fee leaves the shielded pool"}
+{"t": 120.55, "kind": "read_only_rpc", "blocked": "z_sendmany", "error": "z_sendmany is not allowed on a read-only connection"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.created          evt_…  delivered attempts=5  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.created          evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.detected         evt_…  delivered attempts=5  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.detected         evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.confirming       evt_…  delivered attempts=5  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.confirming       evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.paid             evt_…  delivered attempts=5  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.paid             evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.created          evt_…  delivered attempts=5  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.created          evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.detected         evt_…  delivered attempts=4  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.detected         evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.partially_paid   evt_…  delivered attempts=4  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.partially_paid   evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.detected         evt_…  delivered attempts=4  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.detected         evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.confirming       evt_…  delivered attempts=4  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.confirming       evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.paid             evt_…  delivered attempts=2  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.paid             evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.created          evt_…  delivered attempts=1  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.created          evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.expired          evt_…  delivered attempts=1  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "invoice.expired          evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.late             evt_…  delivered attempts=1  http://127.0.0.1:8098/hook"}
+{"t": 123.61, "kind": "delivery", "line": "payment.late             evt_…  delivered attempts=1  http://127.0.0.1:8099/zechook"}
+{"t": 123.62, "kind": "done", "seconds": 124}

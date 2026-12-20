@@ -1,0 +1,24 @@
+shop listening on http://127.0.0.1:8099
+[shop] {"shop": "order_created", "order_id": "order-1", "invoice": "inv_7pmp48JlXqiwMjRl"}
+[shop] {"shop": "webhook_ok", "type": "invoice.created", "event": "evt_f8a3c49a1a3b21c991f677e4", "order_id": "order-1"}
+[shop] {"shop": "webhook_ok", "type": "payment.detected", "event": "evt_d106d6971be4950fa1e46ba9", "order_id": "order-1"}
+[shop] {"shop": "webhook_ok", "type": "invoice.confirming", "event": "evt_29110ab5ad5538b1a0cfa2cd", "order_id": "order-1"}
+[shop] {"shop": "webhook_ok", "type": "invoice.paid", "event": "evt_f3c5472c6d19ab1b19b8e8b1", "order_id": "order-1"}
+[shop] {"shop": "order_status", "order_id": "order-1", "status": "PAID - shipping"}
+[shop] {"shop": "order_created", "order_id": "order-2", "invoice": "inv_G5m57Wz2lKt7Ou81"}
+[shop] {"shop": "webhook_ok", "type": "invoice.created", "event": "evt_82bc984918af273e8fe2573b", "order_id": "order-2"}
+[shop] {"shop": "webhook_ok", "type": "payment.detected", "event": "evt_913e70cd5f8cb8624c2f16ad", "order_id": "order-2"}
+[shop] {"shop": "webhook_ok", "type": "invoice.partially_paid", "event": "evt_d9776fc54b471f733b80f551", "order_id": "order-2"}
+[shop] {"shop": "order_status", "order_id": "order-2", "status": "partially paid, missing 0.15 ZEC"}
+[shop] {"shop": "webhook_ok", "type": "payment.detected", "event": "evt_2aec57cc8e47b59a551adce8", "order_id": "order-2"}
+[shop] {"shop": "webhook_ok", "type": "invoice.confirming", "event": "evt_253d3c9c2f7ee77b26fce35d", "order_id": "order-2"}
+[shop] {"shop": "webhook_ok", "type": "invoice.paid", "event": "evt_ee05a97097edd4a7e2c467b6", "order_id": "order-2"}
+[shop] {"shop": "order_status", "order_id": "order-2", "status": "PAID - shipping"}
+[shop] {"shop": "order_created", "order_id": "order-3", "invoice": "inv_56qPuPQtBGYwumMj"}
+[shop] {"shop": "webhook_ok", "type": "invoice.created", "event": "evt_c74345a6680b3d25cdc65e12", "order_id": "order-3"}
+[shop] {"shop": "webhook_ok", "type": "invoice.expired", "event": "evt_98381c47c8997985a284c94f", "order_id": "order-3"}
+[shop] {"shop": "order_status", "order_id": "order-3", "status": "expired"}
+[shop] {"shop": "webhook_ok", "type": "payment.late", "event": "evt_7b39fd7f09d7c4612621ad92", "order_id": "order-3"}
+[shop] {"shop": "order_status", "order_id": "order-3", "status": "expired, late payment: refund 0.03 ZEC ready to pay"}
+[shop] {"shop": "webhook_rejected", "reason": "signature mismatch"}
+[shop] {"shop": "webhook_rejected", "reason": "timestamp outside tolerance (possible replay)"}

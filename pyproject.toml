@@ -1,0 +1,18 @@
+[project]
+name = "zechook"
+version = "0.1.0"
+description = "Shielded Zcash payment requests (ZIP-321) and signed payment webhooks for developers"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["segno>=1.6"]
+
+[project.scripts]
+zechook = "zechook.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["zechook"]

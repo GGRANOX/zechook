@@ -1,0 +1,162 @@
+[
+  {
+    "t": 6.47,
+    "kind": "invoice_state",
+    "invoice": "inv_7pmp48JlXqiwMjRl",
+    "status": "open",
+    "received": 0,
+    "confirmed": 0,
+    "confirmations": 0,
+    "height": 112
+  },
+  {
+    "t": 8.48,
+    "kind": "invoice_state",
+    "invoice": "inv_7pmp48JlXqiwMjRl",
+    "status": "confirming",
+    "received": 12500000,
+    "confirmed": 0,
+    "confirmations": 0,
+    "height": 113
+  },
+  {
+    "t": 12.49,
+    "kind": "invoice_state",
+    "invoice": "inv_7pmp48JlXqiwMjRl",
+    "status": "confirming",
+    "received": 12500000,
+    "confirmed": 0,
+    "confirmations": 1,
+    "height": 114
+  },
+  {
+    "t": 16.51,
+    "kind": "invoice_state",
+    "invoice": "inv_7pmp48JlXqiwMjRl",
+    "status": "confirming",
+    "received": 12500000,
+    "confirmed": 0,
+    "confirmations": 2,
+    "height": 115
+  },
+  {
+    "t": 20.52,
+    "kind": "invoice_state",
+    "invoice": "inv_7pmp48JlXqiwMjRl",
+    "status": "paid",
+    "received": 12500000,
+    "confirmed": 12500000,
+    "confirmations": 3,
+    "height": 116
+  },
+  {
+    "t": 23.67,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "open",
+    "received": 0,
+    "confirmed": 0,
+    "confirmations": 0,
+    "height": 116
+  },
+  {
+    "t": 25.67,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "partially_paid",
+    "received": 5000000,
+    "confirmed": 0,
+    "confirmations": 1,
+    "height": 117
+  },
+  {
+    "t": 28.8,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "partially_paid",
+    "received": 5000000,
+    "confirmed": 0,
+    "confirmations": 1,
+    "height": 117
+  },
+  {
+    "t": 29.81,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "partially_paid",
+    "received": 5000000,
+    "confirmed": 0,
+    "confirmations": 2,
+    "height": 118
+  },
+  {
+    "t": 31.82,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "confirming",
+    "received": 20000000,
+    "confirmed": 0,
+    "confirmations": 2,
+    "height": 118
+  },
+  {
+    "t": 34.83,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "confirming",
+    "received": 20000000,
+    "confirmed": 5000000,
+    "confirmations": 3,
+    "height": 119
+  },
+  {
+    "t": 38.84,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "confirming",
+    "received": 20000000,
+    "confirmed": 5000000,
+    "confirmations": 4,
+    "height": 120
+  },
+  {
+    "t": 43.86,
+    "kind": "invoice_state",
+    "invoice": "inv_G5m57Wz2lKt7Ou81",
+    "status": "paid",
+    "received": 20000000,
+    "confirmed": 20000000,
+    "confirmations": 5,
+    "height": 121
+  },
+  {
+    "t": 46.38,
+    "kind": "invoice_state",
+    "invoice": "inv_56qPuPQtBGYwumMj",
+    "status": "open",
+    "received": 0,
+    "confirmed": 0,
+    "confirmations": 0,
+    "height": 121
+  },
+  {
+    "t": 107.59,
+    "kind": "invoice_state",
+    "invoice": "inv_56qPuPQtBGYwumMj",
+    "status": "expired",
+    "received": 0,
+    "confirmed": 0,
+    "confirmations": 0,
+    "height": 135
+  },
+  {
+    "t": 112.78,
+    "kind": "event",
+    "type": "payment.late",
+    "invoice": "inv_56qPuPQtBGYwumMj",
+    "amount": "0.03",
+    "note": "received after the invoice expired; refund it",
+    "refund_to": "uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u",
+    "refund_uri": "zcash:uregtest1kwe2h4f8h92uuyg3zhrjrff995cw2hhvjya9hqg8n2ulek622d76hgdfyp86c3lank8gwk8ner2k2djfvq6t58ujp909ft6jtsdm7r3u?amount=0.03&memo=UmVmdW5kIGZvciBpbnZfNTZxUHVQUXRCR1l3dW1NaiAobGF0ZSBwYXltZW50KQ"
+  }
+]
